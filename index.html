@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <title>Bookshelf App</title>
+    <link rel="stylesheet" href="/assets/styles/style.css" />
+    <!-- Impor script kamu di sini -->
+    <!-- Lampirkan `defer` jika pemanggilan dilakukan dalam <head> -->
+    <script defer src="/assets/scripts/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Bookshelf</h1>
+    </header>
+
+    <main>
+      <section class="search">
+        <form id="searchBook" data-testid="searchBookForm">
+          <label for="searchBookTitle"></label>
+          <input id="searchBookTitle" type="text" data-testid="searchBookFormTitleInput" placeholder="Cari Buku di Rak" />
+          <button id="searchSubmit" type="submit" data-testid="searchBookFormSubmitButton">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+      </section>
+
+    <div class="bookContainer">
+      <section class="form">
+        <h2 style="margin-bottom: 10px;">Tambah Buku Baru</h2>
+
+        <form id="bookForm" data-testid="bookForm">
+
+          <div class="inputBook">
+            <label for="bookFormTitle">Judul</label>
+            <input id="bookFormTitle" type="text" required data-testid="bookFormTitleInput" />
+          </div>
+
+          <div class="inputBook">
+            <label for="bookFormAuthor">Penulis</label>
+            <input id="bookFormAuthor" type="text" required data-testid="bookFormAuthorInput" />
+          </div>
+
+          <div class="inputBook">
+            <label for="bookFormYear">Tahun</label>
+            <input id="bookFormYear" type="number" required data-testid="bookFormYearInput" />
+          </div>
+
+          <div class="inputBook inputBookCheckBook">
+            <div class="bookFormIsComletedContainer">
+              <label for="bookFormIsComplete">Selesai dibaca</label>
+              <input
+                id="bookFormIsComplete"
+                type="checkbox"
+                data-testid="bookFormIsCompleteCheckbox"
+              />
+            </div>
+          </div>
+
+          <button id="bookFormSubmit" type="submit" data-testid="bookFormSubmitButton">
+            Masukkan Buku ke rak
+          </button>
+        </form>
+      </section>
+
+      <div class="bookListContainer">
+
+        <section class="bookList incompletedBook">
+          <h2>Belum selesai dibaca</h2>
+          <br>
+
+          <div id="incompleteBookList" data-testid="incompleteBookList">
+            <!-- 
+              Ini adalah struktur HTML untuk masing-masing buku.
+              Pastikan susunan elemen beserta atribut data-testid menyesuaikan seperti contoh ini.
+            -->
+          </div>
+        </section>
+
+        <section class="bookList completedBook">
+          <h2>Selesai dibaca</h2>
+          <br>
+
+          <div id="completeBookList" data-testid="completeBookList">
+            <!-- 
+              Ini adalah struktur HTML untuk masing-masing buku.
+              Pastikan susunan elemen beserta atribut data-testid menyesuaikan seperti contoh ini.
+            -->
+              <div class="btn-wrapper"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+    </main>
+  </body>
+</html>

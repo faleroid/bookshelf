@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, sans-serif;
+}
+
+header{
+    border-bottom: 1px solid rgb(71, 71, 71);
+    padding: 10px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.048);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(30px) saturate(180%);
+}
+
+header h1{
+    font-size: 30px;
+    font-weight: 600;
+    color: white;
+}
+
+h2{
+    text-align: center;
+}
+
+body{
+     background: rgb(15, 15, 15);
+     height: 100vh;
+     background-attachment: fixed;
+}
+
+main{
+    padding: 20px 10px;
+    display: flex;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    height: fit-content;
+}
+
+.search form{
+    display: flex;
+    justify-content: space-between;
+    width: 630px;
+    align-items: center; /* sejajarkan vertikal */
+    gap: 10px;
+    padding: 8px 25px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.048);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(5px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.search input{
+    font-size: 15px;
+    border: 1px solid black;
+    width: 600px;
+    height: 20px;
+    border: none;
+    outline: none;  
+    background: none;
+    color: white;
+}
+
+.search button:hover{
+    font-size: 23px;
+    color: rgb(186, 186, 186);
+}
+
+.search button{
+    background: none;
+    color: gray;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    border-left: 1px solid rgba(128, 128, 128, 0.523) ;
+    padding-left: 15px;
+}
+
+.bookContainer{
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 650px;
+}
+
+.form{
+    font-size: 16px;
+    width: 100%;
+    height: max-content;
+    padding: 20px;
+    color: white;
+    background: rgba(255, 255, 255, 0.068);
+    backdrop-filter: blur(10px) saturate(180%);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.inputBook{
+    display: flex;
+    flex-flow: column;
+    justify-content: left;
+}
+
+.inputBook input{
+    background: rgba(255, 255, 255, 0.048);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(30px) saturate(180%);
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    padding: 7px 15px;
+    color: white;
+}
+
+.inputBookCheckBook{
+    margin-top: 20px;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.2);
+    margin: 10px;
+    accent-color: #b7b7b8;
+    border-radius: 30px;
+}
+
+#bookFormSubmit{
+    background: rgba(255, 255, 255, 0.048);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(30px) saturate(180%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#bookFormSubmit:hover{
+    background: rgba(255, 255, 255, 0.132);
+
+}
+
+.bookListContainer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 106%;
+}
+
+.bookList {
+    background: rgba(255, 255, 255, 0.096);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(30px) saturate(180%);
+    font-size: 14px;
+    border:1px solid gray;
+    border-radius: 30px;
+    width: 100%;
+    padding: 20px;
+    color: white;
+}
+
+.bookListContainer button{
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: white;
+    margin: 15px 10px 0 0;
+    cursor: pointer;
+}
+
+.bookListContainer button:hover{
+    color: rgb(192, 189, 230);
+    font-size: 22px;
+}
+
+#incompleteBookList, #completeBookList{
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+}
+
+[data-testid="bookItem"]{
+    background: rgba(255, 255, 255, 0.048);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    backdrop-filter: blur(30px) saturate(180%);
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: white;
+}
+
+[data-testid="bookItem"] h3{
+    font-size: 20px;
+    line-height: 25px;
+}
+
+.btn-wrapper{
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+}
+
+.btn-wrapper i{
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.233);
+}
+
+.btn-wrapper i:hover{
+    font-size: 27px;
+    color: rgba(255, 255, 255, 0.388);
+}
+    
